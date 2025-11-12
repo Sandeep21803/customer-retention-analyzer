@@ -1,0 +1,8 @@
+How It Works:
+
+1. The script loads customer data.
+2. Calculates `Days_Since_Last_Purchase` for each customer.
+3. Defines churn if the last purchase was over 90 days ago.
+4. Calculates overall churn and retention rates.
+5. Exports results for Power BI visualization.
+6. You can modify the churn definition for your business logic.
